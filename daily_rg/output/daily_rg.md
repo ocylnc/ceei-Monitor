@@ -1,3 +1,3 @@
-📅 25.12.2026 RESMİ GAZETE RAPORU
+📅 26.12.2026 RESMİ GAZETE RAPORU
 
 Resmi Gazete RSS içeriği alınamadı (boş feed).
